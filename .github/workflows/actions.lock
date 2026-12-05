@@ -14,7 +14,7 @@ workflows:
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
         - 'jdx/mise-action@f5be966e4a917d54244728e6a5fdcd1d93a35e6c'
     '.github/workflows/wc-pr-title.yml':
-        - 'amannn/action-semantic-pull-request@48f256284bd46cdaab1048c3721360e808335d50'
+        - 'amannn/action-semantic-pull-request@66e72920af32222769c386d81f89656ebcb6d6d5'
     '.github/workflows/wc-securefix.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
         - 'civitaspo/csm-ci-actions@4eec63156502010e1d11aa0e5b7ff31a64788d3e'
@@ -40,9 +40,9 @@ dependencies:
         commit: 'sha1-cf430e030ddbb5b0abf93d22962f4752f3646cd9'
         owner_id: 44036562
         repo_id: 192625955
-    'amannn/action-semantic-pull-request@48f256284bd46cdaab1048c3721360e808335d50':
-        ref: 'v6.1.1'
-        commit: 'sha1-48f256284bd46cdaab1048c3721360e808335d50'
+    'amannn/action-semantic-pull-request@66e72920af32222769c386d81f89656ebcb6d6d5':
+        ref: 'v6.1.4'
+        commit: 'sha1-66e72920af32222769c386d81f89656ebcb6d6d5'
         owner_id: 4038316
         repo_id: 220418983
     'civitaspo/csm-ci-actions@4eec63156502010e1d11aa0e5b7ff31a64788d3e':
